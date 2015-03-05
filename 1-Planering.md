@@ -3,3 +3,12 @@
 ***
 
 ## **[1.1 Kundbeskrivning](https://github.com/itgsod-Axel-IngelssonFredler/Hemsideprojekt-2/wiki/1.1--Kundbeskrivning)**
+
+
+***
+
+## **[1.2 Målgrupp, Personas och Scenarios](https://github.com/itgsod-Axel-IngelssonFredler/Hemsideprojekt-2/wiki/1.2-M%C3%A5lgrupp,-Personas-och-Scenarios)**
+
+
+***
+
