@@ -17,3 +17,4 @@
 
 ***
 
+## **[1.4 Flödesschema/Sitemap](https://github.com/itgsod-Axel-IngelssonFredler/Hemsideprojekt-2/wiki/1.4-Fl%C3%B6descchema---Sitemap)**
