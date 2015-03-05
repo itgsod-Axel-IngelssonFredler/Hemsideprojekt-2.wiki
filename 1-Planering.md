@@ -1,4 +1,4 @@
-**Nedan finner du länkar till samtliga delar som tillhör planeringen delen av skolsido-projektet.**
+**Nedan finner du länkar till samtliga delar som tillhör planering delen av skolsido-projektet.**
 
 ***
 
