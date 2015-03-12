@@ -12,7 +12,11 @@
 
 ***
 
-## **[1.2.2 Personas & Scenarios]**
+## **[1.2.2 Personas & Scenarios](https://github.com/itgsod-Axel-IngelssonFredler/Hemsideprojekt-2/wiki/1.2.2-Personas-&-Scenarios)**
+
+
+***
+
 
 ## **[1.3 Mockup](https://github.com/itgsod-Axel-IngelssonFredler/Hemsideprojekt-2/wiki/1.3-Mockup)**
 
