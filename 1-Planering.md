@@ -24,3 +24,7 @@
 ***
 
 ## **[1.4 Flödesschema/Sitemap](https://github.com/itgsod-Axel-IngelssonFredler/Hemsideprojekt-2/wiki/1.4-Fl%C3%B6descchema---Sitemap)**
+
+***
+
+## **[1.5 CRAP, Rule of thirds och Färgschema](https://github.com/itgsod-Axel-IngelssonFredler/Hemsideprojekt-2/wiki/1.5-CRAP,-Rule-of-Thirds-och-F%C3%A4rgschema)**
